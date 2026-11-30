@@ -1,5 +1,5 @@
 import { DATA } from "@/data/resume";
-import { ArrowUpRight, type LucideIcon } from "lucide-react";
+import { ArrowRight, ArrowUpRight, type LucideIcon } from "lucide-react";
 
 type MenuItem = { href: string; label: string; icon: LucideIcon };
 
@@ -11,7 +11,7 @@ export default function HeroMenu({ missing = [] }: { missing?: string[] }) {
     if (!missing.includes(item.href)) return [item];
     return "fallback" in item ? [{ ...item, href: item.fallback }] : [];
   });
-  if (items.length === 0) return null;
+  if (items.length === 0 && !DATA.openToWork.enabled) return null;
 
   return (
     <nav aria-label="Main" className="mt-3">
@@ -33,6 +33,17 @@ export default function HeroMenu({ missing = [] }: { missing?: string[] }) {
             </li>
           );
         })}
+        {DATA.openToWork.enabled && (
+          <li>
+            <a
+              href={DATA.openToWork.buttonHref}
+              className="group h-8 px-3.5 flex items-center gap-1.5 rounded-full text-sm font-medium bg-foreground text-background transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              {DATA.openToWork.buttonLabel}
+              <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden />
+            </a>
+          </li>
+        )}
       </ul>
     </nav>
   );

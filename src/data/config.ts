@@ -32,7 +32,7 @@ export const CONFIG = {
   // characters) so it stays readable on phones. Use "" for plain dots.
   // ---------------------------------------------------------------------------
   header: {
-    dotsText: "",
+    dotsText: "OPEN TO WORK",
   },
 
   // ---------------------------------------------------------------------------

@@ -230,6 +230,17 @@ export default function HomePage({
                 delay={BLUR_FADE_DELAY}
                 text={DATA.description}
               />
+              {DATA.openToWork.enabled && (
+                <BlurFade fade={false} delay={BLUR_FADE_DELAY}>
+                  <p className="flex items-center gap-2 text-sm md:text-base font-medium text-foreground">
+                    <span className="relative flex size-2 shrink-0" aria-hidden>
+                      <span className="absolute inline-flex size-full animate-ping rounded-full bg-green-500 opacity-60" />
+                      <span className="relative inline-flex size-2 rounded-full bg-green-500" />
+                    </span>
+                    {DATA.openToWork.status}
+                  </p>
+                </BlurFade>
+              )}
               <BlurFade fade={false} delay={BLUR_FADE_DELAY * 2}>
                 <HeroMenu missing={missingMenuHrefs} />
               </BlurFade>

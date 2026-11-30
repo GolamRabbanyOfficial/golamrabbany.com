@@ -25,8 +25,17 @@ export const DATA = {
   // Shown in search results and link previews (aim for 150-160 characters).
   metaDescription:
     "Golam Rabbany, Cloud Security Engineer and national CTF champion. Google Cloud Professional Cloud Architect and 4x AWS Certified, securing multi-cloud environments.",
+  // Job-search status under the hero tagline, plus a "Hire me" button in the
+  // hero menu. Set enabled: false to hide both once you've found a role
+  // (and set header.dotsText back to "" in src/data/config.ts).
+  openToWork: {
+    enabled: true,
+    status: "I'm looking for a job. Available to start now.",
+    buttonLabel: "Hire me",
+    buttonHref: "#contact",
+  },
   summary:
-    "I started my cybersecurity journey in 2019, during COVID, when there was no AI, focusing on hands-on learning, CTF competitions and creating content. Since then I've won [several national CTF championships](#hackathons), competed in 100+ national and international events, and authored challenges for international CTFs. I currently work as an [Associate Cloud Engineer and Cloud Content Engineer at Elite Cloud PTE. LTD.](#work), a multi-cloud CSP partner. Before that, I was a Cybersecurity Content Writer at BowTiedCyber LLC in the USA, writing about both offensive and defensive security. Outside work, I explore AI, cloud and cybersecurity, and share what I learn on my blog and YouTube channel. I also tutor, and have experience teaching international students.",
+    "I started my cybersecurity journey in 2019, during COVID, when there was no AI, focusing on hands-on learning, CTF competitions and creating content. Since then I've won [several national CTF championships](#hackathons), competed in 100+ national and international events, and authored challenges for international CTFs. Until November 2026, I worked as an [Associate Cloud Engineer at Elite Cloud PTE. LTD.](#work), a multi-cloud CSP partner. Before that, I was a Cybersecurity Content Writer at BowTiedCyber LLC in the USA, writing about both offensive and defensive security. Outside work, I explore AI, cloud and cybersecurity, and share what I learn on my blog and YouTube channel. I also tutor, and have experience teaching international students. I'm now looking for my next role in cloud or cybersecurity, so [get in touch](#contact) if you're hiring.",
   avatarUrl: "/picofme.png",
   // Small copy shown on the page (the PNG above stays for search engines).
   avatarThumbUrl: "/picofme-256.webp",
@@ -69,7 +78,7 @@ export const DATA = {
       order: 9, enabled: true,
       label: "Contact",
       heading: "Get in Touch",
-      text: "Have a question, an opportunity, or an idea to collaborate on in cloud security? Send me an email or reach out on LinkedIn, and I'll get back to you.",
+      text: "I'm open to new roles in cloud and cybersecurity. Hiring, or have a question or an idea to collaborate on? Send me an email or reach out on LinkedIn, and I'll get back to you.",
     },
   },
   // Blog posts are pulled from this Substack's RSS feed at build time.
