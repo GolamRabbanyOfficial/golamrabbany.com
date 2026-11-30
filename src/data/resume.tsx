@@ -38,8 +38,9 @@ export const DATA = {
     "I started my cybersecurity journey in 2019, during COVID, when there was no AI, focusing on hands-on learning, CTF competitions and creating content. Since then I've won [several national CTF championships](#hackathons), competed in 100+ national and international events, and authored challenges for international CTFs. Until November 2026, I worked as an [Associate Cloud Engineer at Elite Cloud PTE. LTD.](#work), a multi-cloud CSP partner. Before that, I was a Cybersecurity Content Writer at BowTiedCyber LLC in the USA, writing about both offensive and defensive security. Outside work, I explore AI, cloud and cybersecurity, and share what I learn on my blog and YouTube channel. I also tutor, and have experience teaching international students. I'm now looking for my next role in cloud or cybersecurity, so [get in touch](#contact) if you're hiring.",
   avatarUrl: "/picofme.png",
   // Small copy shown on the page (the PNG above stays for search engines).
-  avatarThumbUrl: "/picofme-256.webp",
-  ogImage: "/og_image.png",
+  // Bump ?v= whenever the photo changes: browsers keep it for 31 days.
+  avatarThumbUrl: "/picofme-256.webp?v=2",
+  ogImage: "/og_image.png?v=2",
   sections: {
     about: { order: 1, enabled: true, heading: "About" },
     work: { order: 2, enabled: true, heading: "Work Experience", presentLabel: "Present" },
