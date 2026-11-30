@@ -33,11 +33,14 @@ export function PostLink({ post, index }: { post: BlogPost; index: number }) {
       <div className="flex flex-col gap-y-1 flex-1">
         <p className="tracking-tight text-lg font-medium">
           <span className="group-hover:text-foreground transition-colors">
-            {post.title}
-            <ArrowUpRight
-              className="ml-1 inline-block size-4 stroke-3 text-muted-foreground opacity-0 -translate-x-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0"
-              aria-hidden
-            />
+            {post.title.split(" ").slice(0, -1).join(" ")}{" "}
+            <span className="whitespace-nowrap">
+              {post.title.split(" ").at(-1)}
+              <ArrowUpRight
+                className="ml-1 inline-block size-4 stroke-3 text-muted-foreground opacity-0 -translate-x-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0"
+                aria-hidden
+              />
+            </span>
           </span>
         </p>
         {post.summary && (

@@ -24,11 +24,11 @@ export default function HeroMenu({ missing = [] }: { missing?: string[] }) {
                 href={item.href}
                 target={isExternal ? "_blank" : undefined}
                 rel={isExternal ? "noopener noreferrer" : undefined}
-                className="group h-8 px-3.5 flex items-center gap-1.5 rounded-full text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                className="group h-8 px-2.5 max-[374px]:px-2 sm:px-3.5 flex items-center gap-1 sm:gap-1.5 rounded-full text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
-                <item.icon className="size-4 transition-transform group-hover:-translate-y-px" aria-hidden />
+                <item.icon className="size-4 max-[374px]:hidden transition-transform group-hover:-translate-y-px" aria-hidden />
                 {item.label}
-                {isExternal && <ArrowUpRight className="size-3 opacity-60" aria-hidden />}
+                {isExternal && <ArrowUpRight className="hidden sm:block size-3 opacity-60" aria-hidden />}
               </a>
             </li>
           );
@@ -37,7 +37,7 @@ export default function HeroMenu({ missing = [] }: { missing?: string[] }) {
           <li>
             <a
               href={DATA.openToWork.buttonHref}
-              className="group h-8 px-3.5 flex items-center gap-1.5 rounded-full text-sm font-medium bg-foreground text-background transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              className="group h-8 px-3 sm:px-3.5 flex items-center gap-1 sm:gap-1.5 rounded-full text-sm font-medium bg-foreground text-background transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               {DATA.openToWork.buttonLabel}
               <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden />

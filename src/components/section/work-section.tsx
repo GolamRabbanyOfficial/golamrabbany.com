@@ -69,9 +69,12 @@ export default function WorkSection({ items }: { items: WorkItem[] }) {
                   <div className="font-sans text-sm text-muted-foreground">
                     {work.title}
                   </div>
+                  <div className="sm:hidden text-xs tabular-nums text-muted-foreground">
+                    {work.start} - {work.end ?? DATA.sections.work.presentLabel}
+                  </div>
                 </div>
               </div>
-              <div className="flex items-center gap-1 text-xs tabular-nums text-muted-foreground text-right flex-none">
+              <div className="hidden sm:flex items-center gap-1 text-xs tabular-nums text-muted-foreground text-right flex-none">
                 <span>
                   {work.start} - {work.end ?? DATA.sections.work.presentLabel}
                 </span>
