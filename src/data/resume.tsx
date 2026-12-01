@@ -39,8 +39,8 @@ export const DATA = {
   avatarUrl: "/picofme.png",
   // Small copy shown on the page (the PNG above stays for search engines).
   // Bump ?v= whenever the photo changes: browsers keep it for 31 days.
-  avatarThumbUrl: "/picofme-256.webp?v=2",
-  ogImage: "/og_image.png?v=2",
+  avatarThumbUrl: "/picofme-256.webp?v=3",
+  ogImage: "/og_image.png?v=3",
   sections: {
     about: { order: 1, enabled: true, heading: "About" },
     work: { order: 2, enabled: true, heading: "Work Experience", presentLabel: "Present" },
