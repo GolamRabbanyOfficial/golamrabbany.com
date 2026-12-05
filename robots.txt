@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://golamrabbany.com/sitemap.xml

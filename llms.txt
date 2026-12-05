@@ -1,0 +1,64 @@
+# Golam Rabbany
+
+> Golam Rabbany, Cloud Security Engineer and national CTF champion. Google Cloud Professional Cloud Architect and 4x AWS Certified, securing multi-cloud environments.
+
+## About
+
+I started my cybersecurity journey in 2019, during COVID, when there was no AI, focusing on hands-on learning, CTF competitions and creating content. Since then I've won several national CTF championships, competed in 100+ national and international events, and authored challenges for international CTFs. Until November 2026, I worked as an Associate Cloud Engineer at Elite Cloud PTE. LTD., a multi-cloud CSP partner. Before that, I was a Cybersecurity Content Writer at BowTiedCyber LLC in the USA, writing about both offensive and defensive security. Outside work, I explore AI, cloud and cybersecurity, and share what I learn on my blog and YouTube channel. I also tutor, and have experience teaching international students. I'm now looking for my next role in cloud or cybersecurity, so get in touch if you're hiring.
+
+## Work experience
+
+- Associate Cloud Engineer, Elite Cloud PTE. LTD. (January 2025 to November 2026): Associate Cloud Engineer at a multi-cloud CSP partner. I worked on cloud solutions for customers and created technical content about cloud platforms and security.
+- CTF Player (Only Events), Federal Bonk Investigations (July 2023 to present): Compete in national CTFs with Federal Bonk Investigations (also known as Bonk Police), mainly on reverse engineering and forensics. Highlights: 1st place at Phoenix Summit CTF 2025 (127 teams), IUT National ICT Fest 2024 and FlagHunt 2023, and 3rd at CyberRaid CTF 2025.
+- Cyber Security Content Writer, BowTiedCyber LLC (June 2022 to April 2024): Authored educational cybersecurity content for the BowTiedCyber newsletter, which serves approximately 20,000 readers monthly, covering both offensive and defensive security.
+- Founder & Team Leader, EliteSploit (December 2020 to August 2022): Founded and led EliteSploit, a CTF team competing in national and international events. In our first national CTF, the National Cyber Drill 2020, we ranked in the Top 8 out of 300+ teams.
+
+## Education
+
+- Bachelor of Science in Computer Science (BCS), University of the People (2024 to Present (Currently Paused))
+
+## Certifications
+
+- [Professional Cloud Architect Certification](https://www.credly.com/badges/fffc992d-163b-47eb-9869-7b15a6d5cc5f), Google Cloud
+- [Associate Cloud Engineer Certification](https://www.credly.com/badges/27fd2d3f-df82-4c31-a22f-8e4a11b30f91), Google Cloud
+- [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/bf6a9f75-2ded-477b-9f49-be70fed087d0), Amazon Web Services
+- [AWS Certified Developer – Associate](https://www.credly.com/badges/2f6a4477-114e-4535-8263-be461e7f0045), Amazon Web Services
+- [AWS Certified Cloud Practitioner](https://www.credly.com/badges/f6cd6fb5-bb07-4325-a979-e1f8400f9d2f), Amazon Web Services
+- [AWS Certified AI Practitioner](https://www.credly.com/badges/b16d0738-ca74-49d2-81eb-f284f7bcbe7c), Amazon Web Services
+- [CompTIA CySA+ ce Certification](https://www.credly.com/badges/835d2584-3585-4767-bca5-693b784f1444), CompTIA
+- [Splunk Certified Cybersecurity Defense Analyst](https://www.credly.com/badges/605292cd-dcda-44ab-bfee-bb4b12b94b35), Splunk
+- [Certified in Cybersecurity (CC)](https://drive.google.com/file/d/1hFqgTGDw-b3o0MWMsZDzwWU_E3-2QZXC/view?usp=drive_link), ISC2
+- [Cloud Attack & Defense Bootcamp](https://www.credly.com/badges/7cc69b43-c841-4dd0-96a7-2b5c15ecc3dd), Pwned Labs
+
+## Projects
+
+- CloudGuard (In Progress): Automated security remediation across multiple AWS accounts. Security Hub collects findings from Config and GuardDuty, and a Step Functions workflow fixes safe issues on its own, like public S3 buckets, open SSH/RDP and stale access keys. Risky fixes wait for one-click approval in Slack.
+- ThreatLens (In Progress): A purple-team lab for AWS. Stratus Red Team attacks a deliberately vulnerable account every night, and detection rules written as code and tagged with MITRE ATT&CK must catch each attack. A heatmap shows every technique as caught, missed or not yet covered.
+
+## CTF competitions
+
+- Phoenix Summit CTF 2025, 🥇Champion: Took 1st place with Federal Bonk Investigations in this nationwide CTF, topping 127 teams and 718 players. Awarded a SANS Institute scholarship for "Foundations: Computers, Technology & Security".
+- National Cyberdrill 2025, 2nd Runner Up: Secured 2nd Runner-Up in the national World Telecommunication & Information Society Day CTF Cyberdrill 2025, organized by BTRC.
+- CyberRaid CTF 2025, 2nd Runner Up: Finished 3rd with Federal Bonk Investigations in the national CyberRaid CTF, organized by the Bangladesh Army.
+- IUT National CTF 2024, 🥇Champion: Claimed 1st place with Federal Bonk Investigations in the national CTF at IUT National ICT Fest 2024, hosted by the Islamic University of Technology.
+- Urchinsec XMAS CTF 2023, Forensic Challenge Author: Authored digital forensics challenges for Urchinsec's international XMAS CTF, played by teams from around the world.
+- Flag Hunt 2023, 🥇Champion: Won the Championship as Bonk_Police in the national FlagHunt 2023, hosted by CTF Community Bangladesh with the IT Directorate, Bangladesh Army.
+- DIUCSC-1 CTF 2023, 1st Runner Up: Finished 1st Runner-Up in the national DIUCSC-CTF-01, hosted by Daffodil International University.
+- Antarjal CTF 2023, 1st Runner Up: Ranked Top 2 playing as BONK Police, an alternate lineup of Federal Bonk Investigations, while our main team took the Championship, making it a 1-2 finish for our team.
+- H4K-IT Annual CTF 2021, Reverse Challenge Author: Authored reverse engineering challenges for H4K-IT's international CTF and helped the organizers run the event.
+- National Cyber Drill 2020, 7th Runner Up: Ranked Top 8 out of 300+ teams with EliteSploit in my first-ever national CTF, where my competitive journey began.
+- Flag Hunt 2020, 4th Runner Up: Ranked Top 5 in a national Jeopardy-style CTF organized by CTF Community Bangladesh.
+
+## Writing
+
+
+## Links
+
+- [Website](https://golamrabbany.com/)
+- [Blog](https://golamrabbany.com/blog/)
+- https://github.com/GolamRabbanyOfficial
+- https://www.linkedin.com/in/golamrabbany/
+- https://x.com/_GolamRabbany
+- https://www.youtube.com/@LearnWithRabbany
+- https://learnwithrabbany.substack.com
+- Email: contact.golamrabbany@gmail.com
